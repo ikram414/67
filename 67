@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Restaurant Menu Card</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Georgia, serif;
+      background-color: #3b101b;
+      color: #3b2f2f;
+      padding: 40px;
+    }
+
+    .menu-card {
+      width: 750px;
+      max-width: 100%;
+      margin: auto;
+      padding: 30px;
+      border: 5px double #c9a44c;
+      border-radius: 20px;
+      background-color: #fff5df;
+      box-shadow: 0 0 25px #16070b;
+    }
+
+    /* Step 3: Typography */
+    .restaurant-name {
+      font-family: Georgia, serif;
+      font-size: 45px;
+      font-weight: bold;
+      font-style: normal;
+      color: #701c2c;
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 5px;
+      text-shadow: 3px 3px 4px #c9a44c;
+      margin-bottom: 5px;
+    }
+
+    /* Step 4: Text Decoration */
+    .tagline {
+      font-size: 18px;
+      font-weight: normal;
+      font-style: italic;
+      text-align: center;
+      color: #9b702e;
+      text-decoration: underline;
+      letter-spacing: 2px;
+      margin-bottom: 35px;
+    }
+
+    .menu-section {
+      display: inline-block;
+      vertical-align: top;
+      width: 48%;
+      min-height: 310px;
+      padding: 15px;
+      margin-bottom: 20px;
+      border: 2px solid #c9a44c;
+      border-radius: 12px;
+      background-color: #fffaf0;
+      box-shadow: 0 5px 12px #bda77e;
+    }
+
+    /* Step 5: Text Transform */
+    .section-title {
+      font-family: Georgia, serif;
+      font-size: 25px;
+      font-weight: bold;
+      color: #701c2c;
+      text-transform: capitalize;
+      text-decoration: overline;
+      text-align: center;
+      letter-spacing: 2px;
+    }
+
+    .dish-name {
+      font-size: 19px;
+      font-weight: bold;
+      color: #8b4513;
+      text-transform: capitalize;
+      margin-bottom: 5px;
+      transition: transform 0.3s ease;
+    }
+
+    /* Step 6: Transform Effects */
+    .dish-name:hover {
+      transform: scale(1.1);
+      color: #b22222;
+    }
+
+    .dish-description {
+      font-size: 14px;
+      font-weight: normal;
+      font-style: italic;
+      line-height: 1.6;
+      text-indent: 25px;
+      color: #555555;
+      margin-top: 5px;
+      margin-bottom: 20px;
+    }
+
+    /* Step 7: Text Shadow and Box Shadow */
+    .special-offer {
+      font-size: 23px;
+      font-weight: bold;
+      color: #ffffff;
+      background-color: #701c2c;
+      text-align: center;
+      text-transform: uppercase;
+      text-shadow: 2px 2px 4px #000000;
+      box-shadow: 0 5px 15px #8b4513;
+      transform: rotate(-2deg);
+      padding: 18px;
+      margin-top: 25px;
+      border: 2px solid #c9a44c;
+      border-radius: 8px;
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 14px;
+      color: #8b4513;
+      letter-spacing: 2px;
+      margin-top: 25px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="menu-card">
+
+    <h1 class="restaurant-name">Tasty Treat Cafe</h1>
+
+    <p class="tagline">Fresh food, happy mood!</p>
+
+    <div class="menu-section">
+
+      <h2 class="section-title">starters</h2>
+
+      <p class="dish-name">cheesy garlic bread</p>
+
+      <p class="dish-description">
+        Crispy bread topped with melted cheese, garlic butter, and fresh herbs.
+      </p>
+
+      <p class="dish-name">spicy corn bites</p>
+
+      <p class="dish-description">
+        Crunchy corn bites served with a tangy dip for a perfect evening snack.
+      </p>
+
+    </div>
+
+    <div class="menu-section">
+
+      <h2 class="section-title">main course</h2>
+
+      <p class="dish-name">creamy pasta bowl</p>
+
+      <p class="dish-description">
+        Soft pasta cooked in creamy sauce with vegetables and delicious seasoning.
+      </p>
+
+      <p class="dish-name">veggie pizza</p>
+
+      <p class="dish-description">
+        A colourful pizza loaded with fresh vegetables, cheese, and tasty sauce.
+      </p>
+
+    </div>
+
+    <p class="special-offer">
+      Weekend Special: 20% Off!
+    </p>
+
+    <p class="footer">
+      GOOD FOOD • GOOD MOOD • GOOD TIMES
+    </p>
+
+  </div>
+
+</body>
+</html>
+
